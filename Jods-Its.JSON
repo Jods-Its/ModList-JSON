@@ -51,6 +51,49 @@
 		},
 		{
 			"type": "mod",
+			"version": "1.0.0",
+			"name": "DeerClothing",
+			"displayName": "Deer Clothing",
+			"author": "Jods-Its",
+			"previousAuthors": "",
+			"released": "2023-12-08",
+			"updated": "2026-12-08",
+			"downloadURL": "https://github.com/Jods-Its/DeerClothing/releases/download/v1.0.0/DeerClothing.zip",
+			"modURL": "https://github.com/Jods-Its/DeerClothing",
+			"description": "Adds 3 previously unaccessible deer clothing items.",
+			"tags": "",
+			"categories": [
+				"Gear Items"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://raw.githubusercontent.com/Jods-Its/DeerClothing/refs/heads/main/DCThumb.png"
+			],
+			"dependencies": [
+				"ModSettings",
+				"ModComponent"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "First release.",
+				"notes": "Unzip the .zip, drop contents in mod folder.",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.61",
+				"mlversion": "0.7.2"
+			},
+			"updater": {
+				"enable": false,
+				"downloads": []
+			},
+			"aliases": []
+		},
+		{
+			"type": "mod",
 			"version": "2.2.3",
 			"name": "Camping Tools",
 			"displayName": "Camping Tools",
